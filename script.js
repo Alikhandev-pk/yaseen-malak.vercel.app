@@ -1,22 +1,19 @@
 // 1. WhatsApp Order System Logic
 function orderOnWhatsApp(itemName, itemPrice) {
-    // Restaurant's WhatsApp Number (Country code + number without plus or zeroes)
-    const phoneNumber = "923195411216"; // Replace with real restaurant number
+    const phoneNumber = "923129126203"; 
     
-    // Construct the message
-    const message = `Hello Yaseen Malak Restaurant! 🍽️\n\nI would like to order:\n*Item:* ${itemName}\n*Price:* Rs. ${itemPrice}\n\nPlease confirm my order.`;
+    // Formatting the message nicely
+    const message = `Hello Italian Pizza! 🍕\n\nI want to order:\n*Item:* ${itemName}\n*Price:* Rs. ${itemPrice}\n\nPlease confirm my order.`;
     
-    // URL Encode the message
+    // Encoding for URL
     const encodedMessage = encodeURIComponent(message);
-    
-    // Create WhatsApp API link
     const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
     
-    // Open in new tab/app
+    // Open WhatsApp
     window.open(whatsappURL, '_blank');
 }
 
-// 2. Sticky Navbar
+// 2. Glassmorphism Sticky Navbar
 const navbar = document.getElementById('navbar');
 window.addEventListener('scroll', () => {
     if (window.scrollY > 50) {
@@ -26,14 +23,14 @@ window.addEventListener('scroll', () => {
     }
 });
 
-// 3. Mobile Menu Toggle
+// 3. Mobile Hamburger Menu Toggle
 const hamburger = document.querySelector('.hamburger');
 const navLinks = document.querySelector('.nav-links');
 
 hamburger.addEventListener('click', () => {
     navLinks.classList.toggle('active');
     
-    // Change icon between Bars and Times (X)
+    // Icon animation
     const icon = hamburger.querySelector('i');
     if (navLinks.classList.contains('active')) {
         icon.classList.remove('fa-bars');
@@ -53,7 +50,7 @@ document.querySelectorAll('.nav-links li a').forEach(link => {
     });
 });
 
-// 4. Scroll Animations using Intersection Observer
+// 4. Smooth Scroll Animations (Intersection Observer)
 const scrollElements = document.querySelectorAll('.scroll-element');
 
 const elementInView = (el, dividend = 1) => {
@@ -73,10 +70,10 @@ const handleScrollAnimation = () => {
     });
 };
 
-// Listen to scroll event for animations
+// Listen to scroll
 window.addEventListener('scroll', () => {
     handleScrollAnimation();
 });
 
-// Trigger once on load to show elements already in view
+// Trigger once on page load to show visible elements
 handleScrollAnimation();

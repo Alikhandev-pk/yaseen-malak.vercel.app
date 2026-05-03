@@ -3,125 +3,181 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yaseen Malak Restaurant | Premium Dining in Peshawar</title>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <title>Italian Pizza | Final v3.3 Premium</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <a href="https://wa.me/923000000000?text=Hello%20Yaseen%20Malak%20Restaurant,%20I%20need%20some%20details." target="_blank" class="floating-wa">
+    <!-- Floating WhatsApp Pulse Button -->
+    <a href="https://wa.me/923129126203?text=Hello%20Italian%20Pizza,%20I%20want%20to%20order." target="_blank" class="floating-wa pulse-anim">
         <i class="fab fa-whatsapp"></i>
     </a>
 
+    <!-- Glassmorphism Navbar -->
     <nav id="navbar">
         <div class="nav-container">
-            <h1 class="logo">Yaseen Malak.</h1>
+            <a href="#" onclick="window.location.reload(); return false;" class="logo">
+                Italian Pizza<span class="dot">.</span>
+            </a>
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
+                <li><a href="#deals">Deals <span class="nav-badge">New</span></a></li>
                 <li><a href="#menu">Menu</a></li>
-                <li><a href="#gallery">Gallery</a></li>
                 <li><a href="#reviews">Reviews</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-            <div class="hamburger">
-                <i class="fas fa-bars"></i>
-            </div>
+            <div class="hamburger"><i class="fas fa-bars"></i></div>
         </div>
     </nav>
 
+    <!-- Hero Section -->
     <header id="home">
         <div class="hero-overlay"></div>
         <div class="hero-content fade-in">
             <div class="hero-badges">
-                <span class="badge"><i class="fas fa-star"></i> 4.1 Rating</span>
-                <span class="badge"><i class="fas fa-pen"></i> 1,060 Google Reviews</span>
+                <span class="badge glow-border"><i class="fas fa-star"></i> 4.4 Rating</span>
+                <span class="badge glow-border"><i class="fas fa-fire"></i> Best in Bashirabad</span>
             </div>
-            <h1>Yaseen Malak Restaurant</h1>
-            <h2 class="subtitle">“Premium Family Dining in Peshawar”</h2>
-            <p class="location"><i class="fas fa-map-marker-alt"></i> Chowk Peshawar Ring Rd.</p>
+            <h1 class="gradient-text">Italian Pizza</h1>
+            <h2 class="subtitle">Authentic Taste, Premium Vibes.</h2>
+            <p class="location"><i class="fas fa-map-marker-alt"></i> Opp. WAPDA House, Pajaggi Rd.</p>
             <div class="hero-buttons">
-                <a href="#menu" class="btn btn-primary">View Menu</a>
-                <a href="#contact" class="btn btn-secondary">Book a Table</a>
+                <a href="#deals" class="btn btn-primary btn-glow">View Deals</a>
+                <a href="#menu" class="btn btn-secondary">Full Menu</a>
             </div>
         </div>
     </header>
 
+    <!-- About Section -->
     <section id="about" class="section">
         <div class="container grid-2">
             <div class="about-text scroll-element">
-                <h4 class="section-subtitle">Our Story</h4>
-                <h2 class="section-title">Tradition Meets Modern Taste</h2>
-                <p>Welcome to Yaseen Malak Restaurant. We provide a highly comfortable family-friendly environment with the best taste and premium service in Peshawar. Come and experience culinary excellence.</p>
+                <h4 class="section-subtitle">Why Choose Us</h4>
+                <h2 class="section-title">Crafted with <span class="gradient-text">Passion</span></h2>
+                <p>Welcome to Italian Pizza Bashirabad. We don't just make pizza; we craft an experience. Using 100% authentic ingredients, hand-tossed dough, and a passion for perfection, we deliver the most mouth-watering pizzas straight from our oven to your table.</p>
                 <ul class="about-features">
-                    <li><i class="fas fa-check-circle"></i> Family-friendly environment</li>
-                    <li><i class="fas fa-check-circle"></i> Traditional & modern food</li>
-                    <li><i class="fas fa-check-circle"></i> Best taste & quality service</li>
+                    <li><i class="fas fa-pizza-slice"></i> Signature Crown Crusts</li>
+                    <li><i class="fas fa-door-closed"></i> Exclusive Private Dining Room</li>
+                    <li><i class="fas fa-moon"></i> Late Night Delivery (Till 3 AM)</li>
                 </ul>
             </div>
             <div class="about-images scroll-element">
-                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Restaurant Interior" class="img-main">
+                <div class="image-wrapper glow-border-large">
+                    <img src="https://images.unsplash.com/photo-1590947132387-155cc02f3212?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Pizza Making">
+                </div>
             </div>
         </div>
     </section>
 
-    <section id="menu" class="section bg-darker">
+    <!-- NEW SECTION: Special Deals -->
+    <section id="deals" class="section bg-darker">
         <div class="container">
             <div class="text-center scroll-element">
-                <h4 class="section-subtitle">Our Specialties</h4>
-                <h2 class="section-title">Popular Dishes</h2>
+                <h4 class="section-subtitle">Hot Offers</h4>
+                <h2 class="section-title">Special <span class="gradient-text">Deals</span></h2>
+            </div>
+            <div class="deals-grid">
+                <!-- Deal 1 -->
+                <div class="deal-card scroll-element glow-border-large">
+                    <div class="deal-info">
+                        <h3>Midnight Craving Deal</h3>
+                        <p>1 Medium Pizza + 4 BBQ Wings + 2 Drinks</p>
+                        <h4 class="deal-price">Rs. 1,499 <span>Rs. 1,800</span></h4>
+                        <button class="btn btn-wa-order" onclick="orderOnWhatsApp('Midnight Craving Deal', '1499')">
+                            <i class="fab fa-whatsapp"></i> Grab Deal
+                        </button>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Deal 1">
+                </div>
+                <!-- Deal 2 -->
+                <div class="deal-card scroll-element glow-border-large">
+                    <div class="deal-info">
+                        <h3>Family Fiesta Deal</h3>
+                        <p>2 Large Pizzas + 1 Large Drink + Garlic Bread</p>
+                        <h4 class="deal-price">Rs. 2,999 <span>Rs. 3,500</span></h4>
+                        <button class="btn btn-wa-order" onclick="orderOnWhatsApp('Family Fiesta Deal', '2999')">
+                            <i class="fab fa-whatsapp"></i> Grab Deal
+                        </button>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Deal 2">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section">
+        <div class="container">
+            <div class="text-center scroll-element">
+                <h4 class="section-subtitle">Our Masterpieces</h4>
+                <h2 class="section-title">The <span class="gradient-text">Premium</span> Menu</h2>
             </div>
             <div class="menu-grid">
-                <div class="food-card scroll-element">
-                    <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Chicken Karahi">
+                <!-- Card 1 -->
+                <div class="food-card scroll-element premium-hover">
+                    <div class="img-box">
+                        <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Crown Crust">
+                        <span class="card-badge">Bestseller</span>
+                    </div>
                     <div class="card-content">
                         <div class="title-price">
-                            <h3>Chicken Karahi</h3>
+                            <h3>Special Crown Crust</h3>
                             <span class="price">Rs. 1800</span>
                         </div>
-                        <p>Authentic Peshawari style chicken cooked in a traditional wok with fresh tomatoes and spices.</p>
-                        <button class="btn btn-wa-order w-100" onclick="orderOnWhatsApp('Chicken Karahi', '1800')">
-                            <i class="fab fa-whatsapp"></i> Order on WhatsApp
+                        <p>Our signature pizza with a glorious crown crust stuffed with premium cheese and chicken.</p>
+                        <button class="btn btn-wa-order w-100" onclick="orderOnWhatsApp('Special Crown Crust Pizza', '1800')">
+                            <i class="fab fa-whatsapp"></i> Order Now
                         </button>
                     </div>
                 </div>
-                <div class="food-card scroll-element">
-                    <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="BBQ Platter">
+                <!-- Card 2 -->
+                <div class="food-card scroll-element premium-hover">
+                    <div class="img-box">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Fajita">
+                    </div>
                     <div class="card-content">
                         <div class="title-price">
-                            <h3>BBQ Platter</h3>
-                            <span class="price">Rs. 3500</span>
+                            <h3>Chicken Fajita</h3>
+                            <span class="price">Rs. 1200</span>
                         </div>
-                        <p>A sizzling mix of Malai Boti, Seekh Kabab, and Tikka pieces, grilled to perfection.</p>
-                        <button class="btn btn-wa-order w-100" onclick="orderOnWhatsApp('BBQ Platter', '3500')">
-                            <i class="fab fa-whatsapp"></i> Order on WhatsApp
+                        <p>Loaded with spiced chicken chunks, fresh bell peppers, onions, and melted mozzarella.</p>
+                        <button class="btn btn-wa-order w-100" onclick="orderOnWhatsApp('Chicken Fajita Pizza', '1200')">
+                            <i class="fab fa-whatsapp"></i> Order Now
                         </button>
                     </div>
                 </div>
-                <div class="food-card scroll-element">
-                    <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Special Biryani">
+                <!-- Card 3 -->
+                <div class="food-card scroll-element premium-hover">
+                    <div class="img-box">
+                        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Alfredo Pasta">
+                    </div>
                     <div class="card-content">
                         <div class="title-price">
-                            <h3>Special Biryani</h3>
-                            <span class="price">Rs. 800</span>
+                            <h3>Alfredo Fettuccine</h3>
+                            <span class="price">Rs. 950</span>
                         </div>
-                        <p>Aromatic basmati rice layered with spiced chicken and our secret blend of premium herbs.</p>
-                        <button class="btn btn-wa-order w-100" onclick="orderOnWhatsApp('Special Biryani', '800')">
-                            <i class="fab fa-whatsapp"></i> Order on WhatsApp
+                        <p>Creamy, rich white sauce pasta topped with freshly grilled chicken breast slices.</p>
+                        <button class="btn btn-wa-order w-100" onclick="orderOnWhatsApp('Alfredo Fettuccine', '950')">
+                            <i class="fab fa-whatsapp"></i> Order Now
                         </button>
                     </div>
                 </div>
-                <div class="food-card scroll-element">
-                    <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Family Handi">
+                <!-- Card 4 -->
+                <div class="food-card scroll-element premium-hover">
+                    <div class="img-box">
+                        <img src="https://images.unsplash.com/photo-1569691899455-88464f6d3ab1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Wings">
+                    </div>
                     <div class="card-content">
                         <div class="title-price">
-                            <h3>Family Handi</h3>
-                            <span class="price">Rs. 2200</span>
+                            <h3>Oven Baked BBQ Wings</h3>
+                            <span class="price">Rs. 600</span>
                         </div>
-                        <p>Creamy, boneless chicken handi served hot in a traditional clay pot for the whole family.</p>
-                        <button class="btn btn-wa-order w-100" onclick="orderOnWhatsApp('Family Handi', '2200')">
-                            <i class="fab fa-whatsapp"></i> Order on WhatsApp
+                        <p>Juicy chicken wings perfectly baked and tossed in our special smoky BBQ sauce.</p>
+                        <button class="btn btn-wa-order w-100" onclick="orderOnWhatsApp('Oven Baked BBQ Wings', '600')">
+                            <i class="fab fa-whatsapp"></i> Order Now
                         </button>
                     </div>
                 </div>
@@ -129,82 +185,66 @@
         </div>
     </section>
 
-    <section id="gallery" class="section">
-        <div class="container text-center scroll-element">
-            <h4 class="section-subtitle">Visuals</h4>
-            <h2 class="section-title">Restaurant Gallery</h2>
-        </div>
-        <div class="gallery-grid scroll-element">
-            <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Gallery">
-            <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Gallery">
-            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Gallery">
-            <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Gallery">
-        </div>
-    </section>
-
+    <!-- NEW SECTION: Reviews -->
     <section id="reviews" class="section bg-darker">
         <div class="container">
             <div class="text-center scroll-element">
                 <h4 class="section-subtitle">Testimonials</h4>
-                <h2 class="section-title">What Our Guests Say</h2>
+                <h2 class="section-title">What They <span class="gradient-text">Say</span></h2>
             </div>
             <div class="reviews-grid">
                 <div class="review-card scroll-element">
                     <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                    <p>"Absolutely amazing Karahi! The family seating area is very comfortable. Highly recommended in Peshawar."</p>
-                    <div class="customer"><h4>Ahmad R.</h4></div>
-                </div>
-                <div class="review-card scroll-element">
-                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                    <p>"The BBQ Platter was fresh and juicy. Great ambiance and very professional staff."</p>
-                    <div class="customer"><h4>Usman K.</h4></div>
+                    <p>"Best pizza in Bashirabad! The crown crust is absolutely loaded with cheese. Private room is great for families."</p>
+                    <h4>- Salman Ali.</h4>
                 </div>
                 <div class="review-card scroll-element">
                     <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
-                    <p>"Best place on Ring Road for a late-night family dinner. The food quality never drops."</p>
-                    <div class="customer"><h4>Sana W.</h4></div>
+                    <p>"Ordered the Midnight deal at 2 AM. Delivery was hot and the taste was premium. Highly recommended!"</p>
+                    <h4>- Waqas Afridi.</h4>
+                </div>
+                <div class="review-card scroll-element">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Their Alfredo Pasta is a hidden gem. Great ambiance and very cooperative staff."</p>
+                    <h4>- Dr. Ayesha.</h4>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- Timing & Contact Section -->
     <section id="contact" class="section">
         <div class="container grid-2">
             <div class="contact-info scroll-element">
-                <h4 class="section-subtitle">Visit Us</h4>
-                <h2 class="section-title">Get In Touch</h2>
+                <h4 class="section-subtitle">Location</h4>
+                <h2 class="section-title">Ready to <span class="gradient-text">Dine?</span></h2>
                 
-                <div class="timing-box">
+                <div class="timing-box glow-border-large">
                     <h3><i class="far fa-clock"></i> Opening Hours</h3>
                     <p>Monday - Sunday</p>
-                    <p class="time">12:00 PM - 2:00 AM</p>
-                    <span class="highlight-text">Open till late night</span>
+                    <p class="time">12:00 PM - 3:00 AM</p>
+                    <span class="highlight-text">Your Late Night Spot</span>
                 </div>
 
                 <div class="contact-details">
-                    <p><i class="fas fa-phone-alt"></i> +92 300 0000000</p>
-                    <p><i class="fas fa-map-marker-alt"></i> Chowk Peshawar Ring Rd, Peshawar</p>
+                    <p><i class="fas fa-phone-alt"></i> <a href="tel:03129126203">0312 9126203</a></p>
+                    <p><i class="fas fa-map-marker-alt"></i> Pajaggi Rd, Opp. WAPDA House, Bashirabad, Peshawar</p>
+                    <p><i class="fas fa-envelope"></i> info@italianpizza.pk</p>
                 </div>
-
-                <form class="contact-form">
-                    <input type="text" placeholder="Your Name" required>
-                    <input type="tel" placeholder="Phone Number" required>
-                    <textarea placeholder="Message or Reservation Details" rows="4" required></textarea>
-                    <button type="submit" class="btn btn-primary w-100">Send Message</button>
-                </form>
             </div>
             
-            <div class="map-container scroll-element">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d105822.84654924765!2d71.463283!3d33.9922258!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38d917b90f0e79cf%3A0xa816b2637558a412!2sPeshawar%2C%20Khyber%20Pakhtunkhwa%2C%20Pakistan!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            <div class="map-container scroll-element glow-border-large">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3307.7282877015494!2d71.5645!3d34.0255!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzTCsDAxJzMxLjgiTiA3McKwMzMnNTIuMiJF!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
             </div>
         </div>
     </section>
 
+    <!-- Super Footer -->
     <footer>
-        <div class="container footer-content">
+        <div class="container footer-grid">
             <div class="footer-brand">
-                <h2>Yaseen Malak.</h2>
-                <p>Premium dining experience on Peshawar Ring Road. Taste the tradition.</p>
+                <h2>Italian Pizza<span class="dot">.</span></h2>
+                <p>The premium pizza experience in Peshawar. Quality ingredients, unforgettable taste.</p>
                 <div class="social-icons">
                     <a href="#"><i class="fab fa-facebook-f"></i></a>
                     <a href="#"><i class="fab fa-instagram"></i></a>
@@ -215,13 +255,14 @@
                 <h3>Quick Links</h3>
                 <ul>
                     <li><a href="#home">Home</a></li>
-                    <li><a href="#menu">Menu</a></li>
-                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#deals">Special Deals</a></li>
+                    <li><a href="#menu">Our Menu</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
                 </ul>
             </div>
         </div>
         <div class="copyright">
-            <p>© 2026 Yaseen Malak Restaurant. All Rights Reserved.</p>
+            <p>© 2026 Italian Pizza. Developed & Designed by Ali Khan (Movonix Solutions).</p>
         </div>
     </footer>
 
