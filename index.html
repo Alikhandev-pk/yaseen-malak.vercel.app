@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yaseen Malak Restaurant | Premium Dining in Peshawar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="https://wa.me/923000000000?text=Hello%20Yaseen%20Malak%20Restaurant,%20I%20need%20some%20details." target="_blank" class="floating-wa">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <h1 class="logo">Yaseen Malak.</h1>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content fade-in">
+            <div class="hero-badges">
+                <span class="badge"><i class="fas fa-star"></i> 4.1 Rating</span>
+                <span class="badge"><i class="fas fa-pen"></i> 1,060 Google Reviews</span>
+            </div>
+            <h1>Yaseen Malak Restaurant</h1>
+            <h2 class="subtitle">“Premium Family Dining in Peshawar”</h2>
+            <p class="location"><i class="fas fa-map-marker-alt"></i> Chowk Peshawar Ring Rd.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#contact" class="btn btn-secondary">Book a Table</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <div class="container grid-2">
+            <div class="about-text scroll-element">
+                <h4 class="section-subtitle">Our Story</h4>
+                <h2 class="section-title">Tradition Meets Modern Taste</h2>
+                <p>Welcome to Yaseen Malak Restaurant. We provide a highly comfortable family-friendly environment with the best taste and premium service in Peshawar. Come and experience culinary excellence.</p>
+                <ul class="about-features">
+                    <li><i class="fas fa-check-circle"></i> Family-friendly environment</li>
+                    <li><i class="fas fa-check-circle"></i> Traditional & modern food</li>
+                    <li><i class="fas fa-check-circle"></i> Best taste & quality service</li>
+                </ul>
+            </div>
+            <div class="about-images scroll-element">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Restaurant Interior" class="img-main">
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="section bg-darker">
+        <div class="container">
+            <div class="text-center scroll-element">
+                <h4 class="section-subtitle">Our Specialties</h4>
+                <h2 class="section-title">Popular Dishes</h2>
+            </div>
+            <div class="menu-grid">
+                <div class="food-card scroll-element">
+                    <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Chicken Karahi">
+                    <div class="card-content">
+                        <div class="title-price">
+                            <h3>Chicken Karahi</h3>
+                            <span class="price">Rs. 1800</span>
+                        </div>
+                        <p>Authentic Peshawari style chicken cooked in a traditional wok with fresh tomatoes and spices.</p>
+                        <button class="btn btn-wa-order w-100" onclick="orderOnWhatsApp('Chicken Karahi', '1800')">
+                            <i class="fab fa-whatsapp"></i> Order on WhatsApp
+                        </button>
+                    </div>
+                </div>
+                <div class="food-card scroll-element">
+                    <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="BBQ Platter">
+                    <div class="card-content">
+                        <div class="title-price">
+                            <h3>BBQ Platter</h3>
+                            <span class="price">Rs. 3500</span>
+                        </div>
+                        <p>A sizzling mix of Malai Boti, Seekh Kabab, and Tikka pieces, grilled to perfection.</p>
+                        <button class="btn btn-wa-order w-100" onclick="orderOnWhatsApp('BBQ Platter', '3500')">
+                            <i class="fab fa-whatsapp"></i> Order on WhatsApp
+                        </button>
+                    </div>
+                </div>
+                <div class="food-card scroll-element">
+                    <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Special Biryani">
+                    <div class="card-content">
+                        <div class="title-price">
+                            <h3>Special Biryani</h3>
+                            <span class="price">Rs. 800</span>
+                        </div>
+                        <p>Aromatic basmati rice layered with spiced chicken and our secret blend of premium herbs.</p>
+                        <button class="btn btn-wa-order w-100" onclick="orderOnWhatsApp('Special Biryani', '800')">
+                            <i class="fab fa-whatsapp"></i> Order on WhatsApp
+                        </button>
+                    </div>
+                </div>
+                <div class="food-card scroll-element">
+                    <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Family Handi">
+                    <div class="card-content">
+                        <div class="title-price">
+                            <h3>Family Handi</h3>
+                            <span class="price">Rs. 2200</span>
+                        </div>
+                        <p>Creamy, boneless chicken handi served hot in a traditional clay pot for the whole family.</p>
+                        <button class="btn btn-wa-order w-100" onclick="orderOnWhatsApp('Family Handi', '2200')">
+                            <i class="fab fa-whatsapp"></i> Order on WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section">
+        <div class="container text-center scroll-element">
+            <h4 class="section-subtitle">Visuals</h4>
+            <h2 class="section-title">Restaurant Gallery</h2>
+        </div>
+        <div class="gallery-grid scroll-element">
+            <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Gallery">
+            <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Gallery">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Gallery">
+            <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Gallery">
+        </div>
+    </section>
+
+    <section id="reviews" class="section bg-darker">
+        <div class="container">
+            <div class="text-center scroll-element">
+                <h4 class="section-subtitle">Testimonials</h4>
+                <h2 class="section-title">What Our Guests Say</h2>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card scroll-element">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Absolutely amazing Karahi! The family seating area is very comfortable. Highly recommended in Peshawar."</p>
+                    <div class="customer"><h4>Ahmad R.</h4></div>
+                </div>
+                <div class="review-card scroll-element">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"The BBQ Platter was fresh and juicy. Great ambiance and very professional staff."</p>
+                    <div class="customer"><h4>Usman K.</h4></div>
+                </div>
+                <div class="review-card scroll-element">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                    <p>"Best place on Ring Road for a late-night family dinner. The food quality never drops."</p>
+                    <div class="customer"><h4>Sana W.</h4></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container grid-2">
+            <div class="contact-info scroll-element">
+                <h4 class="section-subtitle">Visit Us</h4>
+                <h2 class="section-title">Get In Touch</h2>
+                
+                <div class="timing-box">
+                    <h3><i class="far fa-clock"></i> Opening Hours</h3>
+                    <p>Monday - Sunday</p>
+                    <p class="time">12:00 PM - 2:00 AM</p>
+                    <span class="highlight-text">Open till late night</span>
+                </div>
+
+                <div class="contact-details">
+                    <p><i class="fas fa-phone-alt"></i> +92 300 0000000</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Chowk Peshawar Ring Rd, Peshawar</p>
+                </div>
+
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="tel" placeholder="Phone Number" required>
+                    <textarea placeholder="Message or Reservation Details" rows="4" required></textarea>
+                    <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                </form>
+            </div>
+            
+            <div class="map-container scroll-element">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d105822.84654924765!2d71.463283!3d33.9922258!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38d917b90f0e79cf%3A0xa816b2637558a412!2sPeshawar%2C%20Khyber%20Pakhtunkhwa%2C%20Pakistan!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h2>Yaseen Malak.</h2>
+                <p>Premium dining experience on Peshawar Ring Road. Taste the tradition.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2026 Yaseen Malak Restaurant. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
